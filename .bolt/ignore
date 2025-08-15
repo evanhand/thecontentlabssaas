@@ -1,0 +1,17 @@
+supabase/migrations/*
+src/pages/Courses.tsx
+src/pages/FAQ.tsx
+src/pages/PowerPrompts.tsx
+src/pages/ProfileOptimization.tsx
+src/pages/StyleBank.tsx
+src/pages/StyleDetail.tsx
+src/components/TeamMemberModal.tsx
+src/components/SocialMediaStatsModal.tsx
+src/components/FootageUploadButton.tsx
+src/components/setup-wizard
+src/components/calendar-v2
+src/components/onboarding
+src/pages/CalendarV2
+src/pages/CalendarV2DetailsPage.tsx
+src/pages/ConversionStrategies.tsx
+src/pages/SOPViewer.tsx
